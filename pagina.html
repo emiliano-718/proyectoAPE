@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula 1</title>
+    <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+    <header>
+        <h1>Formula 1</h1>
+        <nav>
+            <ul>
+                <li><a href="#definicion">Qué es</a></li>
+                <li><a href="#equipos">Equipos</a></li>
+                <li><a href="#pilotos">Pilotos</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#reglas">Reglas</a></li>
+                <li><a href="#glosario">Glosario</a></li>
+                <li><a href="#datos curiosos">Datos curiosos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <button id="btn-tema">Modo oscuro</button>
+    </header>
+
+    <main>
+        <section id="definicion">
+            <h2>¿Qué es la Fórmula 1?</h2>
+            <article>
+                <h3>Definición</h3>
+                <p>La Fórmula 1 es la máxima categoría del automovilismo internacional de monoplazas.
+                   Está regulada por la Federación Internacional del Automóvil (FIA)
+                   y gestionada comercialmente por Formula One Group.</p>
+                <img src="https://brandemia.org/sites/default/files/inline/images/logo_formula1_nuevo.jpg" alt="Logo de la Fórmula 1">
+            </article>
+        </section>
+
+        <section id="equipos">
+            <h2>¿Qué equipos hay en la Fórmula 1?</h2>
+            <article>
+                <h3>Escuderías</h3>
+                <p>La Fórmula 1 está compuesta por diferentes equipos o escuderías que compiten por el título,
+                   y cada escudería cuenta con dos pilotos. En total son 11, lo que nos deja con 22 pilotos
+                   distintos. Los equipos son:</p>
+                <ol>
+                    <li>Alpine</li>
+                    <li>Aston Martin</li>
+                    <li>Audi</li>
+                    <li>Cadillac</li>
+                    <li>Ferrari</li>
+                    <li>Haas</li>
+                    <li>McLaren</li>
+                    <li>Mercedes</li>
+                    <li>Racing Bulls</li>
+                    <li>Red Bull Racing</li>
+                    <li>Williams</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="pilotos">
+            <h2>Lista oficial de pilotos y sus escuderías</h2>
+            <article>
+                <h3>Pilotos</h3>
+                <p><a href="https://www.formula1.com/en/drivers">Lista de pilotos</a></p>
+            </article>
+        </section>
+
+        <section id="historia">
+            <h2>¿Desde cuándo se compite por la Fórmula 1?</h2>
+            <article>
+                <h3>Historia</h3>
+                <p>La categoría se compite oficialmente desde 1950. El primer ganador del título fue el piloto
+                   italiano Giuseppe Farina. Actualmente, el último piloto campeón fue el italiano
+                   Andrea Kimi Antonelli.</p>
+                <p>La escudería con más títulos de constructores es Ferrari, con 16 títulos, seguida por
+                   McLaren con 10, y Williams y Mercedes con 9.</p>
+            </article>
+        </section>
+
+        <section id="reglas">
+            <h2>¿Cuáles son las reglas de la Fórmula 1?</h2>
+            <article>
+                <h3>Reglamento</h3>
+                <p>Las reglas de la Fórmula 1, reguladas por la FIA, combinan normas deportivas y técnicas para
+                   garantizar la seguridad y la competitividad en cada Gran Premio. En pista, los pilotos compiten
+                   por completar la distancia de carrera, que generalmente es de unos 305 km, tras definir el orden
+                   de salida en la clasificación (Q1, Q2 y Q3), respetando los límites del circuito, las señales de
+                   bandera, las paradas en boxes y los sistemas de gestión de energía y aerodinámica vigentes, como
+                   los ajustes de 2026 en dimensiones de los monoplazas y reparto híbrido del motor.</p>
+                <p>Al final de cada carrera, los diez primeros pilotos suman puntos (25, 18, 15, 12, 10, 8, 6, 4, 2
+                   y 1) para los campeonatos de pilotos y constructores, mientras que las infracciones, como exceder
+                   los límites de velocidad en el pit lane o provocar colisiones, se sancionan con recargos de
+                   tiempo, pérdida de posiciones o descalificación.</p>
+            </article>
+        </section>
+
+        <section id="glosario">
+            <h2>Cosas a tener en cuenta (qualy, pole position, boxes, etc.)</h2>
+            <label for="buscador">Buscar término:</label>
+            <input type="search" id="buscador" placeholder="Ej: pole, boxes, bandera...">
+
+            <article>
+                <h3>Clasificación (Qualy)</h3>
+                <p>Son pruebas contrarreloj (Q1, Q2 y Q3) que determinan el orden de salida de los pilotos en la parrilla. Suelen disputarse los sábados y no otorgan puntos por sí mismas.</p>
+            </article>
+            <article>
+                <h3>Pole position</h3>
+                <p>Es el primer lugar de la parrilla de salida. Lo consigue el piloto más rápido de la clasificación y le facilita evitar el tráfico al inicio de la carrera.</p>
+            </article>
+            <article>
+                <h3>Boxes</h3>
+                <p>Es la zona donde los equipos cambian neumáticos, reparan el auto y hacen ajustes durante la carrera.</p>
+            </article>
+            <article>
+                <h3>Safety Car</h3>
+                <p>Es un auto de seguridad que sale a pista tras un accidente para que los pilotos reduzcan la velocidad y se agrupen detrás de él.</p>
+            </article>
+            <article>
+                <h3>Bandera roja</h3>
+                <p>Detiene la sesión o la carrera cuando la pista no es segura, por ejemplo tras un accidente grave o por lluvia intensa.</p>
+            </article>
+
+            <p id="sin-resultados" hidden>Sin resultados</p>
+        </section>
+
+        <section id="lista">
+            <h2>Mi lista de pilotos favoritos</h2>
+            <article>
+                <h3>Agregar piloto</h3>
+                <form id="form-lista">
+                    <input type="text" id="input-item" placeholder="Nombre del piloto">
+                    <button type="submit">Añadir</button>
+                </form>
+                <ul id="lista-items"></ul>
+            </article>
+        </section>
+
+        <section id="api">
+            <h2>Clasificación de pilotos (API)</h2>
+            <article>
+                <h3>5 pilotos al azar</h3>
+                <p id="api-estado"></p>
+                <ol id="api-lista"></ol>
+                <button type="button" id="btn-recargar">Recargar</button>
+            </article>
+        </section>
+
+        <section id="datos curiosos">
+    <h2>Datos curiosos</h2>
+    <article>
+        <h3>Desde el servidor PHP</h3>
+        <p id="curiosos-estado"></p>
+        <ul id="curiosos-lista"></ul>
+        <button type="button" id="btn-curiosos">Nuevos datos</button>
+    </article>
+</section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <article>
+                <h3>Escríbenos</h3>
+                <p>Si quieres contactarte, llena los siguientes campos:</p>
+                <form id="form-contacto" novalidate>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre">
+
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" name="correo">
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+                <div id="errores" aria-live="polite"></div>
+            </article>
+        </section>
+
+        <aside>
+            <h3>Más información</h3>
+            <p><a href="https://www.formula1.com/en/teams">Página oficial de la Fórmula 1</a></p>
+            <button id="btn-like">Me gusta</button>
+            <p>Me gusta: <span id="contador">0</span></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Página hecha como tarea de HTML semántico.</p>
+        <p id="fecha"></p>
+    </footer>
+
+    <button type="button" id="btn-subir" hidden>↑ Volver arriba</button>
+    <script src="pagina.js"></script>
+</body>
+</html>
